@@ -1,0 +1,3 @@
+---
+_epel_packages:
+  - epel-release

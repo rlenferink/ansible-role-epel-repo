@@ -1,0 +1,6 @@
+---
+
+- name: Install epel packages
+  ansible.builtin.package:
+    name: "{{ _epel_packages }}"
+    state: present
